@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env
+.env.local
+.vercel
+scripts/config.json
+scripts/_cache/
+scripts/_out/
+.local-store/
+public/_local/
+__pycache__/
+*.pyc

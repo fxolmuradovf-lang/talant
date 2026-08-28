@@ -1,0 +1,31 @@
+{
+  "_comment": "Бу файлни config.json деб нусхалаб, ўзингизга мослаб тўлдиринг.",
+
+  "site_url": "https://SIZNING-LOYIHANGIZ.vercel.app",
+  "admin_token": "Vercel'даги ADMIN_TOKEN билан бир хил бўлиши шарт",
+  "q_folder": "C:\\Users\\User\\Desktop\\Q",
+
+  "xlsx_name": "Baza yangi struktura.xlsx",
+  "sheet": "",
+  "header_row": 1,
+
+  "columns": {
+    "name": "P",
+    "dob": "AR",
+    "education": "U",
+    "position": ["C", "D", "E"]
+  },
+  "id_column": "",
+
+  "recursive": true,
+  "prefer_extensions": [".jpg", ".jpeg", ".png", ".webp", ".docx", ".doc", ".rtf", ".odt", ".pdf"],
+  "min_photo_px": 120,
+  "photo_max_edge": 1000,
+  "photo_quality": 85,
+  "thumb_max_edge": 320,
+  "thumb_quality": 78,
+  "fuzzy_cutoff": 0.88,
+  "upload_workers": 6,
+  "soffice_path": "",
+  "request_timeout": 120
+}
